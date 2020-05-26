@@ -332,7 +332,7 @@ de partager notre travail.
 ### Tableau d'avancement
 | Soutenance |                          1                          |                                    2                                    |                       3                       |
 |------------|:---------------------------------------------------:|:-----------------------------------------------------------------------:|:---------------------------------------------:|
-| Tâches     | - Multijoueur - Déplacements des personnages - Menu | - Déroulement d'une partie - Mécanismes des personnages - Partie sonore | - IA - Système de points - Équilibrage du jeu |
+| Tâches     | Multijoueur - Déplacements des personnages - Menu | Déroulement d'une partie - Mécanismes des personnages - Partie sonore | IA - Système de points - Équilibrage du jeu |
 | Map        |                         33%                         |                                   66%                                   |                      100%                     |
 
 Conclusion
