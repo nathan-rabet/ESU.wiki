@@ -1,7 +1,7 @@
 Installation
 ============
 
-Après avoir téléchargé le fichier d'installation (E.S.U. setup.exe),
+Après avoir téléchargé le fichier d'installation (ESU_setup.exe),
 vous devrez double-cliquer dessus afin de le lancer.
 
 ![Install 1](https://user-images.githubusercontent.com/13369175/82924274-622b7e00-9f7c-11ea-9a4e-dc6b1898a382.png)
